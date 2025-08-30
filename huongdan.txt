@@ -1,0 +1,8 @@
+$ npx prisma migrate dev --name init
+$ npx prisma init
+$ npm install @prisma/extension-accelerate @prisma/client
+$ npm install prisma tsx --save-dev
+$ npm install @clerk/nextjs
+$ npm i -D daisyui@latest
+$ npx create-next-app@latest
+$ npm install prisma @prisma/client
